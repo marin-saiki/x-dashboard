@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:07:01",
+ "generated_at": "2026-11-30T12:28:36",
  "accounts": [
   {
    "daily": [
@@ -557,33 +557,18 @@
     },
     {
      "date": "2026-11-30",
-     "following_likes": 70,
-     "foryou_likes": 150,
+     "following_likes": 84,
+     "foryou_likes": 158,
      "search_likes": 0,
-     "total_likes": 220,
+     "total_likes": 242,
      "followers": 279,
      "follower_gain": -1,
-     "gain_per_foryou_pct": -0.67,
-     "runs_ok": 5,
-     "runs_total": 5
+     "gain_per_foryou_pct": -0.63,
+     "runs_ok": 6,
+     "runs_total": 6
     }
    ],
    "runs": [
-    {
-     "at": "2026-11-13T14:58:46",
-     "hour": 14,
-     "following": {
-      "target": 14,
-      "liked": 14
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 22
-     },
-     "ok": false,
-     "followers": 209,
-     "note": "候補不足（除外 42 件）"
-    },
     {
      "at": "2026-11-13T15:58:50",
      "hour": 15,
@@ -4168,6 +4153,21 @@
      "ok": true,
      "followers": 279,
      "note": ""
+    },
+    {
+     "at": "2026-11-30T12:00:13",
+     "hour": 12,
+     "following": {
+      "target": 14,
+      "liked": 14
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 8
+     },
+     "ok": true,
+     "followers": null,
+     "note": "時間切れ（run_budget_min を増やすと最後まで回ります）"
     }
    ],
    "handle": "Umapro_Saiki",
@@ -5520,33 +5520,18 @@
   },
   {
    "date": "2026-11-30",
-   "following_likes": 70,
-   "foryou_likes": 150,
+   "following_likes": 84,
+   "foryou_likes": 158,
    "search_likes": 0,
-   "total_likes": 220,
+   "total_likes": 242,
    "followers": 279,
    "follower_gain": -1,
-   "gain_per_foryou_pct": -0.67,
-   "runs_ok": 5,
-   "runs_total": 5
+   "gain_per_foryou_pct": -0.63,
+   "runs_ok": 6,
+   "runs_total": 6
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-13T14:58:46",
-   "hour": 14,
-   "following": {
-    "target": 14,
-    "liked": 14
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 22
-   },
-   "ok": false,
-   "followers": 209,
-   "note": "候補不足（除外 42 件）"
-  },
   {
    "at": "2026-11-13T15:58:50",
    "hour": 15,
@@ -9131,6 +9116,21 @@
    "ok": true,
    "followers": 279,
    "note": ""
+  },
+  {
+   "at": "2026-11-30T12:00:13",
+   "hour": 12,
+   "following": {
+    "target": 14,
+    "liked": 14
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 8
+   },
+   "ok": true,
+   "followers": null,
+   "note": "時間切れ（run_budget_min を増やすと最後まで回ります）"
   }
  ]
 }
