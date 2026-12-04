@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:09:12",
+ "generated_at": "2026-12-04T16:07:11",
  "accounts": [
   {
    "daily": [
@@ -605,33 +605,18 @@
     },
     {
      "date": "2026-12-04",
-     "following_likes": 126,
-     "foryou_likes": 270,
+     "following_likes": 140,
+     "foryou_likes": 300,
      "search_likes": 0,
-     "total_likes": 396,
+     "total_likes": 440,
      "followers": 281,
      "follower_gain": 1,
-     "gain_per_foryou_pct": 0.37,
-     "runs_ok": 9,
-     "runs_total": 9
+     "gain_per_foryou_pct": 0.33,
+     "runs_ok": 10,
+     "runs_total": 10
     }
    ],
    "runs": [
-    {
-     "at": "2026-11-18T09:00:06",
-     "hour": 9,
-     "following": {
-      "target": 14,
-      "liked": 14
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 30
-     },
-     "ok": true,
-     "followers": 263,
-     "note": ""
-    },
     {
      "at": "2026-11-18T10:00:06",
      "hour": 10,
@@ -4216,6 +4201,21 @@
      "ok": true,
      "followers": 281,
      "note": ""
+    },
+    {
+     "at": "2026-12-04T16:00:09",
+     "hour": 16,
+     "following": {
+      "target": 14,
+      "liked": 14
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 30
+     },
+     "ok": true,
+     "followers": 281,
+     "note": ""
     }
    ],
    "handle": "Umapro_Saiki",
@@ -5616,33 +5616,18 @@
   },
   {
    "date": "2026-12-04",
-   "following_likes": 126,
-   "foryou_likes": 270,
+   "following_likes": 140,
+   "foryou_likes": 300,
    "search_likes": 0,
-   "total_likes": 396,
+   "total_likes": 440,
    "followers": 281,
    "follower_gain": 1,
-   "gain_per_foryou_pct": 0.37,
-   "runs_ok": 9,
-   "runs_total": 9
+   "gain_per_foryou_pct": 0.33,
+   "runs_ok": 10,
+   "runs_total": 10
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T09:00:06",
-   "hour": 9,
-   "following": {
-    "target": 14,
-    "liked": 14
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 30
-   },
-   "ok": true,
-   "followers": 263,
-   "note": ""
-  },
   {
    "at": "2026-11-18T10:00:06",
    "hour": 10,
@@ -9216,6 +9201,21 @@
   {
    "at": "2026-12-04T15:00:05",
    "hour": 15,
+   "following": {
+    "target": 14,
+    "liked": 14
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 30
+   },
+   "ok": true,
+   "followers": 281,
+   "note": ""
+  },
+  {
+   "at": "2026-12-04T16:00:09",
+   "hour": 16,
    "following": {
     "target": 14,
     "liked": 14
