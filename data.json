@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:50:03",
+ "generated_at": "2026-12-06T07:26:08",
  "accounts": [
   {
    "daily": [
@@ -626,24 +626,21 @@
      "gain_per_foryou_pct": 0.0,
      "runs_ok": 8,
      "runs_total": 9
+    },
+    {
+     "date": "2026-12-06",
+     "following_likes": 0,
+     "foryou_likes": 0,
+     "search_likes": 0,
+     "total_likes": 0,
+     "followers": 280,
+     "follower_gain": -1,
+     "gain_per_foryou_pct": null,
+     "runs_ok": 1,
+     "runs_total": 1
     }
    ],
    "runs": [
-    {
-     "at": "2026-11-20T11:00:05",
-     "hour": 11,
-     "following": {
-      "target": 14,
-      "liked": 0
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 0
-     },
-     "ok": false,
-     "followers": null,
-     "note": "エラー"
-    },
     {
      "at": "2026-11-20T11:06:55",
      "hour": 11,
@@ -4228,6 +4225,21 @@
      "ok": false,
      "followers": null,
      "note": "X側の制限/確認画面: おすすめ"
+    },
+    {
+     "at": "2026-12-06T07:00:13",
+     "hour": 7,
+     "following": {
+      "target": 14,
+      "liked": 0
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 0
+     },
+     "ok": true,
+     "followers": 280,
+     "note": "時間切れ（run_budget_min を増やすと最後まで回ります）"
     }
    ],
    "handle": "Umapro_Saiki",
@@ -5649,24 +5661,21 @@
    "gain_per_foryou_pct": 0.0,
    "runs_ok": 8,
    "runs_total": 9
+  },
+  {
+   "date": "2026-12-06",
+   "following_likes": 0,
+   "foryou_likes": 0,
+   "search_likes": 0,
+   "total_likes": 0,
+   "followers": 280,
+   "follower_gain": -1,
+   "gain_per_foryou_pct": null,
+   "runs_ok": 1,
+   "runs_total": 1
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T11:00:05",
-   "hour": 11,
-   "following": {
-    "target": 14,
-    "liked": 0
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 0
-   },
-   "ok": false,
-   "followers": null,
-   "note": "エラー"
-  },
   {
    "at": "2026-11-20T11:06:55",
    "hour": 11,
@@ -9251,6 +9260,21 @@
    "ok": false,
    "followers": null,
    "note": "X側の制限/確認画面: おすすめ"
+  },
+  {
+   "at": "2026-12-06T07:00:13",
+   "hour": 7,
+   "following": {
+    "target": 14,
+    "liked": 0
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 0
+   },
+   "ok": true,
+   "followers": 280,
+   "note": "時間切れ（run_budget_min を増やすと最後まで回ります）"
   }
  ]
 }
