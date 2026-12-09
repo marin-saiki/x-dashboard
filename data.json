@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:50:03",
+ "generated_at": "2026-12-10T07:00:47",
  "accounts": [
   {
    "daily": [
@@ -674,24 +674,21 @@
      "gain_per_foryou_pct": null,
      "runs_ok": 0,
      "runs_total": 0
+    },
+    {
+     "date": "2026-12-10",
+     "following_likes": 0,
+     "foryou_likes": 0,
+     "search_likes": 0,
+     "total_likes": 0,
+     "followers": null,
+     "follower_gain": null,
+     "gain_per_foryou_pct": null,
+     "runs_ok": 0,
+     "runs_total": 0
     }
    ],
    "runs": [
-    {
-     "at": "2026-11-25T12:00:09",
-     "hour": 12,
-     "following": {
-      "target": 14,
-      "liked": 14
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 30
-     },
-     "ok": true,
-     "followers": 282,
-     "note": ""
-    },
     {
      "at": "2026-11-25T13:00:10",
      "hour": 13,
@@ -4276,6 +4273,21 @@
      "ok": false,
      "followers": null,
      "note": "エラー"
+    },
+    {
+     "at": "2026-12-10T07:00:13",
+     "hour": 7,
+     "following": {
+      "target": 14,
+      "liked": 0
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 0
+     },
+     "ok": false,
+     "followers": null,
+     "note": "エラー"
     }
    ],
    "handle": "Umapro_Saiki",
@@ -5745,24 +5757,21 @@
    "gain_per_foryou_pct": null,
    "runs_ok": 0,
    "runs_total": 0
+  },
+  {
+   "date": "2026-12-10",
+   "following_likes": 0,
+   "foryou_likes": 0,
+   "search_likes": 0,
+   "total_likes": 0,
+   "followers": null,
+   "follower_gain": null,
+   "gain_per_foryou_pct": null,
+   "runs_ok": 0,
+   "runs_total": 0
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T12:00:09",
-   "hour": 12,
-   "following": {
-    "target": 14,
-    "liked": 14
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 30
-   },
-   "ok": true,
-   "followers": 282,
-   "note": ""
-  },
   {
    "at": "2026-11-25T13:00:10",
    "hour": 13,
@@ -9336,6 +9345,21 @@
   {
    "at": "2026-12-09T23:00:05",
    "hour": 23,
+   "following": {
+    "target": 14,
+    "liked": 0
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 0
+   },
+   "ok": false,
+   "followers": null,
+   "note": "エラー"
+  },
+  {
+   "at": "2026-12-10T07:00:13",
+   "hour": 7,
    "following": {
     "target": 14,
     "liked": 0
