@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:50:03",
+ "generated_at": "2026-12-25T15:00:39",
  "accounts": [
   {
    "daily": [
@@ -857,21 +857,6 @@
     }
    ],
    "runs": [
-    {
-     "at": "2026-12-08T14:00:09",
-     "hour": 14,
-     "following": {
-      "target": 14,
-      "liked": 0
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 0
-     },
-     "ok": false,
-     "followers": null,
-     "note": "エラー"
-    },
     {
      "at": "2026-12-08T15:00:08",
      "hour": 15,
@@ -4456,6 +4441,21 @@
      "ok": false,
      "followers": null,
      "note": "エラー"
+    },
+    {
+     "at": "2026-12-25T15:00:07",
+     "hour": 15,
+     "following": {
+      "target": 14,
+      "liked": 0
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 0
+     },
+     "ok": false,
+     "followers": null,
+     "note": "エラー"
     }
    ],
    "handle": "Umapro_Saiki",
@@ -6108,21 +6108,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-08T14:00:09",
-   "hour": 14,
-   "following": {
-    "target": 14,
-    "liked": 0
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 0
-   },
-   "ok": false,
-   "followers": null,
-   "note": "エラー"
-  },
   {
    "at": "2026-12-08T15:00:08",
    "hour": 15,
@@ -9696,6 +9681,21 @@
   {
    "at": "2026-12-25T14:00:13",
    "hour": 14,
+   "following": {
+    "target": 14,
+    "liked": 0
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 0
+   },
+   "ok": false,
+   "followers": null,
+   "note": "エラー"
+  },
+  {
+   "at": "2026-12-25T15:00:07",
+   "hour": 15,
    "following": {
     "target": 14,
     "liked": 0
