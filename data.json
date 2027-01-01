@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:07:51",
+ "generated_at": "2027-01-01T13:05:34",
  "accounts": [
   {
    "daily": [
@@ -929,33 +929,18 @@
     },
     {
      "date": "2027-01-01",
-     "following_likes": 84,
+     "following_likes": 86,
      "foryou_likes": 180,
      "search_likes": 0,
-     "total_likes": 264,
+     "total_likes": 266,
      "followers": 281,
      "follower_gain": 0,
      "gain_per_foryou_pct": 0.0,
      "runs_ok": 6,
-     "runs_total": 6
+     "runs_total": 7
     }
    ],
    "runs": [
-    {
-     "at": "2026-12-17T07:00:13",
-     "hour": 7,
-     "following": {
-      "target": 14,
-      "liked": 14
-     },
-     "foryou": {
-      "target": 30,
-      "liked": 30
-     },
-     "ok": true,
-     "followers": 280,
-     "note": ""
-    },
     {
      "at": "2026-12-17T08:00:07",
      "hour": 8,
@@ -4540,6 +4525,21 @@
      "ok": true,
      "followers": 281,
      "note": ""
+    },
+    {
+     "at": "2027-01-01T13:00:08",
+     "hour": 13,
+     "following": {
+      "target": 14,
+      "liked": 2
+     },
+     "foryou": {
+      "target": 30,
+      "liked": 0
+     },
+     "ok": false,
+     "followers": null,
+     "note": "X側の制限/確認画面: おすすめ"
     }
    ],
    "handle": "Umapro_Saiki",
@@ -6264,33 +6264,18 @@
   },
   {
    "date": "2027-01-01",
-   "following_likes": 84,
+   "following_likes": 86,
    "foryou_likes": 180,
    "search_likes": 0,
-   "total_likes": 264,
+   "total_likes": 266,
    "followers": 281,
    "follower_gain": 0,
    "gain_per_foryou_pct": 0.0,
    "runs_ok": 6,
-   "runs_total": 6
+   "runs_total": 7
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T07:00:13",
-   "hour": 7,
-   "following": {
-    "target": 14,
-    "liked": 14
-   },
-   "foryou": {
-    "target": 30,
-    "liked": 30
-   },
-   "ok": true,
-   "followers": 280,
-   "note": ""
-  },
   {
    "at": "2026-12-17T08:00:07",
    "hour": 8,
@@ -9875,6 +9860,21 @@
    "ok": true,
    "followers": 281,
    "note": ""
+  },
+  {
+   "at": "2027-01-01T13:00:08",
+   "hour": 13,
+   "following": {
+    "target": 14,
+    "liked": 2
+   },
+   "foryou": {
+    "target": 30,
+    "liked": 0
+   },
+   "ok": false,
+   "followers": null,
+   "note": "X側の制限/確認画面: おすすめ"
   }
  ]
 }
